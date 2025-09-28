@@ -8,16 +8,16 @@ Bước 1: Open Postman and create a POST request to:
 - Send the request.
 - Check the response (e.g., 200 OK with "welcome" message).
 - results: { message: 'User registered successfully!' }
-- ![register test](cookie_session_auth/public/results/auth_register1.png)
+- ![register test](./public/results/auth_register1.png)
 
 Bước 2: Open MongoDB Compass
 Bước 3: connect localhost
 bước 4: select database sessionAuth
 bước 5: 
 5.1 select collection users
-- ![MongoDB collection users Test](cookie_session_auth/public/results/auth_register2.png)
+- ![MongoDB collection users Test](./public/results/auth_register2.png)
 5.2 select collection sessions
-- ![MongoDB collection sessions Test](cookie_session_auth/public/results/auth_register3.png)
+- ![MongoDB collection sessions Test](./public/results/auth_register3.png)
 
 b. login
 Bước 1: Open Postman and create a POST request to:
@@ -27,13 +27,13 @@ Bước 1: Open Postman and create a POST request to:
 - Send the request.
 - Check the response (e.g., 200 OK with "welcome" message).
 - results:{ message: 'Login successful!' }
-- ![login test](cookie_session_auth/public/results/auth_login1.png)
+- ![login test](./public/results/auth_login1.png)
 
 Bước 2: Open MongoDB Compass
 Bước 3: connect localhost
 bước 4: select database sessionAuth
 bước 5: select collection sessions
-- ![MongoDB collection sessions Test](cookie_session_auth/public/results/auth_login2.png)
+- ![MongoDB collection sessions Test](./public/results/auth_login2.png)
 
 c. profile
 Bước 1: Open Postman and create a GET request to:
@@ -41,7 +41,7 @@ Bước 1: Open Postman and create a GET request to:
 Bước 2: Send the request.
 - Check the response (e.g., 200 OK with "welcome" message).
 - results:Hiện thông tin về username:`admin`
-- ![profile test](cookie_session_auth/public/results/auth_profile.png)
+- ![profile test](./public/results/auth_profile.png)
 
 d. logout
 Bước 1: Open Postman and create a GET request to:
@@ -49,11 +49,11 @@ Bước 1: Open Postman and create a GET request to:
 Bước 2: Send the request.
 - Check the response (e.g., 200 OK with "welcome" message).
 - results:{ message: 'Logout successful!' }
-- ![logout test](cookie_session_auth/public/results/auth_logout1.png)
+- ![logout test](./public/results/auth_logout1.png)
 
 Bước 2: Open MongoDB Compass
 Bước 3: connect localhost
 bước 4: select database cookieApp
 bước 5: select collection cookies
-- ![MongoDB collection sessions Test](cookie_session_auth/public/results/auth_logout2.png)
+- ![MongoDB collection sessions Test](./public/results/auth_logout2.png)
 
